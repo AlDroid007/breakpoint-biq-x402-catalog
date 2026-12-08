@@ -74,6 +74,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;color:v
       <li>Signed price for <code>cbBTC</code> or <code>WETH</code>: <span class="mono" id="oraclePrice">paid</span></li>
       <li>Public keys and the daily signed log: free</li>
       <li>Verifier on Base: <a class="mono" href="https://basescan.org/address/0x1ab62916a7978d7d700930bc9176533ce16bd330" target="_blank" rel="noopener">0x1ab6…d330</a></li>
+      <li>Reference DeFi contract <b>BIQCollateralCheck</b> (view-only, holds no funds): checks a signed cbBTC price and says whether a loan is inside a 70% loan-to-value limit. On Base: <a class="mono" href="https://basescan.org/address/0x5f7eaa03b13b8ce9331796c3b0ae7f4a2d99f47f" target="_blank" rel="noopener">0x5f7e…f47f</a> · <a href="https://repo.sourcify.dev/8453/0x5f7EAA03b13B8cE9331796c3b0AE7F4a2D99f47f" target="_blank" rel="noopener">verified source</a> · <a href="https://github.com/jgmale123/x402-integration-kit/tree/main/examples/biq-collateral-check" target="_blank" rel="noopener">code &amp; README (MIT)</a>. A starting point: audit it before you put money behind it.</li>
       <li>For agents: MCP server <code>https://www.blockchainiq.co/api/mcp</code>, tool <code>get_signed_value</code></li>
       <li>npm: <code>blockchainiq-x402-agentkit@1.2.0</code> (Coinbase AgentKit), <code>plugin-blockchainiq@0.3.0</code> (ElizaOS)</li>
     </ul>
